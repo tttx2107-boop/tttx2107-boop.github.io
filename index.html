@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>王晋 | 中国地质大学（北京）安全科学与工程学院</title>
+<meta name="description" content="王晋，中国地质大学（北京）安全科学与工程学院副教授。研究方向：钻井工程、随钻测量、井下高压液电脉冲、钻柱振动反演。">
+<style>
+  :root{
+    --ink:#16222e; --ink-2:#3d4d5c; --muted:#71808e;
+    --line:#d9e0e6; --line-strong:#aab8c4;
+    --accent:#1e5c74; --accent-soft:#e8f1f4;
+    --bg:#fafbfc; --card:#ffffff;
+    --serif:"Source Han Serif SC","Noto Serif CJK SC","Songti SC",serif;
+    --sans:"Source Han Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 28px}
+
+  /* 顶栏 */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,251,252,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:.04em}
+  .brand small{display:block;font-family:var(--sans);font-size:11px;font-weight:400;color:var(--muted);letter-spacing:.08em;line-height:1.2}
+  nav{display:flex;gap:26px;flex-wrap:wrap}
+  nav a{color:var(--ink-2);text-decoration:none;font-size:14px;padding:4px 0;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+  /* 首屏 */
+  .hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:end}
+  .eyebrow{font-size:13px;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:14px}
+  h1{font-family:var(--serif);font-size:56px;line-height:1.15;letter-spacing:.06em;font-weight:700}
+  .title{font-size:19px;color:var(--ink-2);margin-top:14px}
+  .affil{font-size:15px;color:var(--muted);margin-top:6px}
+  .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border:1px solid var(--line-strong);border-radius:3px;text-decoration:none;color:var(--ink);font-size:14px;background:var(--card)}
+  .btn:hover{border-color:var(--accent);color:var(--accent)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{background:#17495e}
+  .facts{border-left:3px solid var(--accent);padding-left:22px}
+  .facts .row{display:flex;justify-content:space-between;gap:20px;font-size:14px;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .facts .row:last-child{border-bottom:0}
+  .facts .k{color:var(--muted)}
+  .facts .v{font-weight:600;text-align:right;word-break:break-all}
+
+  /* 统计 */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:0 0 8px}
+  .stat{background:var(--card);padding:22px 20px;text-align:center}
+  .stat b{display:block;font-family:var(--serif);font-size:34px;line-height:1.2;color:var(--accent)}
+  .stat span{font-size:13px;color:var(--muted)}
+
+  /* 通用区块 */
+  section{padding:60px 0;border-bottom:1px solid var(--line)}
+  .sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:28px}
+  .sec-h h2{font-family:var(--serif);font-size:28px;letter-spacing:.04em}
+  .sec-h .en{font-size:12px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+  .lead{color:var(--ink-2);max-width:760px}
+
+  /* 研究主线图 */
+  .flow{background:var(--card);border:1px solid var(--line);padding:26px 20px}
+  .flow svg{width:100%;height:auto;display:block}
+
+  /* 列表 */
+  .items{display:grid;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);padding:18px 22px}
+  .item .tag{display:inline-block;font-size:11px;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:2px;margin-right:10px;vertical-align:2px}
+  .item h3{font-size:16px;line-height:1.6;font-weight:600;display:inline}
+  .item .meta{font-size:13px;color:var(--muted);margin-top:6px}
+  .item a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line-strong)}
+  .item a:hover{border-bottom-color:var(--accent)}
+  .num{color:var(--muted);font-size:13px;margin-right:10px;font-variant-numeric:tabular-nums}
+
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .panel{background:var(--card);border:1px solid var(--line);padding:22px}
+  .panel h3{font-size:17px;margin-bottom:10px;font-weight:600}
+  .panel p{font-size:14px;color:var(--ink-2)}
+
+  footer{padding:34px 0 50px;color:var(--muted);font-size:13px}
+  footer b{color:var(--ink-2)}
+  footer p{margin-bottom:6px}
+
+  @media(max-width:760px){
+    .hero-grid{grid-template-columns:1fr;gap:32px}.hero{padding:48px 0 40px}
+    h1{font-size:42px}.stats{grid-template-columns:repeat(2,1fr)}
+    .two-col{grid-template-columns:1fr}
+    nav{gap:16px;font-size:13px}.wrap{padding:0 20px}
+    section{padding:44px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">王晋<small>JIN WANG · CUGB</small></div>
+    <nav>
+      <a href="#about">简介</a>
+      <a href="#research">研究方向</a>
+      <a href="#papers">论文</a>
+      <a href="#patents">专利</a>
+      <a href="#projects">项目</a>
+      <a href="#code">代码</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">中国地质大学（北京）· 安全科学与工程学院</div>
+        <h1>王 晋</h1>
+        <div class="title">副教授</div>
+        <div class="affil">博士（地质资源与地质工程，2020）· 浙江大学硕士 · 郑州大学学士</div>
+        <div class="links">
+          <a class="btn primary" href="mailto:wjyzm286@163.com">邮件联系</a>
+          <a class="btn" href="https://orcid.org/0000-0002-8544-5003" target="_blank" rel="noopener">ORCID</a>
+          <a class="btn" href="https://github.com/tttx2107-boop" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://elib.cugb.edu.cn/https/77726476706e69737468656265737421e3f449932b317a1e7d1d8eaed6502720e2244f/scholar/scholarDetail/2910.shtml" target="_blank" rel="noopener">学者成果库</a>
+        </div>
+      </div>
+      <div class="facts">
+        <div class="row"><span class="k">单位</span><span class="v">中国地质大学（北京）</span></div>
+        <div class="row"><span class="k">学院</span><span class="v">安全科学与工程学院</span></div>
+        <div class="row"><span class="k">职称</span><span class="v">副教授（2025– ）</span></div>
+        <div class="row"><span class="k">ORCID</span><span class="v">0000-0002-8544-5003</span></div>
+        <div class="row"><span class="k">邮箱</span><span class="v">wjyzm286@163.com</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="stats">
+      <div class="stat"><b>33</b><span>成果总量</span></div>
+      <div class="stat"><b>118</b><span>被引频次</span></div>
+      <div class="stat"><b>5</b><span>H 指数</span></div>
+      <div class="stat"><b>10</b><span>G 指数</span></div>
+    </div>
+    <div class="sec-h"><h2>简介</h2><span class="en">Profile</span></div>
+    <p class="lead">从事钻井工程与井下信息获取方向的研究与教学。近期工作集中在底部钻柱振动反演、井下高压液电脉冲的能量分配与岩体致裂机理，以及随钻测量与井下工具的结构设计。主持国家科技重大专项专题一项，在研万米科学钻探关键技术体系梳理。</p>
+  </section>
+
+  <section id="research">
+    <div class="sec-h"><h2>研究方向</h2><span class="en">Research</span></div>
+    <p class="lead" style="margin-bottom:20px">以下方向据在研项目与代表性论文归纳，非学校学者库原字段。</p>
+    <div class="flow">
+      <svg viewBox="0 0 920 210" role="img" aria-label="两条研究主线：井下数据到风险诊断；液电脉冲到岩体致裂">
+        <defs>
+          <marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+            <path d="M0,0 L9,4.5 L0,9 Z" fill="#1e5c74"/>
+          </marker>
+        </defs>
+        <text x="10" y="24" font-family="sans-serif" font-size="13" font-weight="700" fill="#71808e">主线一 · 井下信息与风险诊断</text>
+        <g font-family="sans-serif" font-size="15" fill="#16222e">
+          <rect x="10" y="42" width="200" height="56" fill="#ffffff" stroke="#1e5c74" stroke-width="2"/>
+          <text x="110" y="65" text-anchor="middle">随钻测量</text><text x="110" y="85" text-anchor="middle" font-size="12" fill="#71808e">工程参数采集</text>
+          <rect x="270" y="42" width="200" height="56" fill="#ffffff" stroke="#1e5c74" stroke-width="2"/>
+          <text x="370" y="65" text-anchor="middle">钻柱振动反演</text><text x="370" y="85" text-anchor="middle" font-size="12" fill="#71808e">底部钻柱动力学</text>
+          <rect x="530" y="42" width="200" height="56" fill="#ffffff" stroke="#1e5c74" stroke-width="2"/>
+          <text x="630" y="65" text-anchor="middle">地层识别</text><text x="630" y="85" text-anchor="middle" font-size="12" fill="#71808e">岩性与工况判别</text>
+          <rect x="790" y="42" width="120" height="56" fill="#1e5c74" stroke="#1e5c74" stroke-width="2"/>
+          <text x="850" y="65" text-anchor="middle" fill="#ffffff">阻卡风险</text><text x="850" y="85" text-anchor="middle" font-size="12" fill="#e8f1f4">监测预警</text>
+        </g>
+        <g stroke="#1e5c74" stroke-width="2" marker-end="url(#ar)">
+          <line x1="212" y1="70" x2="266" y2="70"/><line x1="472" y1="70" x2="526" y2="70"/><line x1="732" y1="70" x2="786" y2="70"/>
+        </g>
+        <text x="10" y="140" font-family="sans-serif" font-size="13" font-weight="700" fill="#71808e">主线二 · 液电脉冲与岩体致裂</text>
+        <g font-family="sans-serif" font-size="15" fill="#16222e">
+          <rect x="10" y="158" width="270" height="50" fill="#ffffff" stroke="#1e5c74" stroke-width="2"/>
+          <text x="145" y="189" text-anchor="middle">高压液电脉冲能量分配</text>
+          <rect x="340" y="158" width="270" height="50" fill="#ffffff" stroke="#1e5c74" stroke-width="2"/>
+          <text x="475" y="189" text-anchor="middle">冲击波传播规律</text>
+          <rect x="670" y="158" width="240" height="50" fill="#1e5c74" stroke="#1e5c74" stroke-width="2"/>
+          <text x="790" y="189" text-anchor="middle" fill="#ffffff">地层条件下岩体致裂</text>
+        </g>
+        <g stroke="#1e5c74" stroke-width="2" marker-end="url(#ar)">
+          <line x1="282" y1="183" x2="336" y2="183"/><line x1="612" y1="183" x2="666" y2="183"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section id="papers">
+    <div class="sec-h"><h2>代表性论文</h2><span class="en">Selected Publications</span></div>
+    <div class="items">
+      <div class="item"><span class="tag">通讯作者</span><h3>Investigation on the influence of in-situ stratigraphic factors on rock fracturing by plasma pulse</h3>
+        <div class="meta">Fang S., Wang J.*, et al. · Physica Scripta, 2025 · <a href="https://doi.org/10.1088/1402-4896/ae1e3e" target="_blank" rel="noopener">DOI 10.1088/1402-4896/ae1e3e</a></div></div>
+      <div class="item"><span class="tag">通讯作者</span><h3>Numerical simulation and experimental investigation of the propagation law of plasma pulse shock waves</h3>
+        <div class="meta">Fang S., Wang J.*, et al. · Physica Scripta, 2024 · <a href="https://doi.org/10.1088/1402-4896/ad9ae4" target="_blank" rel="noopener">DOI 10.1088/1402-4896/ad9ae4</a></div></div>
+      <div class="item"><span class="tag">第一作者</span><h3>A novel hydraulic balanced turbine for stability control and application in drilling tools</h3>
+        <div class="meta">Wang J.*, et al. · Engineering Applications of Computational Fluid Mechanics, 2022 · <a href="https://doi.org/10.1080/19942060.2022.2088620" target="_blank" rel="noopener">DOI 10.1080/19942060.2022.2088620</a></div></div>
+      <div class="item"><span class="tag">第一作者</span><h3>Dynamic analysis of simple pendulum model under variable damping</h3>
+        <div class="meta">Wang J.*, et al. · Alexandria Engineering Journal, 2022, 61(12): 10563–10575 · <a href="https://doi.org/10.1016/j.aej.2022.03.064" target="_blank" rel="noopener">DOI 10.1016/j.aej.2022.03.064</a></div></div>
+      <div class="item"><span class="tag">第一作者</span><h3>Experimental measurement on friction performance of PDC bearings for oil drilling under different working conditions</h3>
+        <div class="meta">Wang J.*, et al. · Measurement, 2020 · <a href="https://doi.org/10.1016/j.measurement.2020.107988" target="_blank" rel="noopener">DOI 10.1016/j.measurement.2020.107988</a></div></div>
+    </div>
+  </section>
+
+  <section id="patents">
+    <div class="sec-h"><h2>代表性专利</h2><span class="en">Selected Patents</span></div>
+    <p class="lead" style="margin-bottom:20px">下列条目取自学校学者成果库公开页，公开号与日期以该页为准。</p>
+    <div class="items">
+      <div class="item"><span class="num">01</span><h3>一种全机械式旋转导向钻井工具</h3><div class="meta">CN115453233A · 2022-12-20 · 李立鑫、张本亚、薛启龙、王晋、汤克虎等</div></div>
+      <div class="item"><span class="num">02</span><h3>一种天然气水合物岩芯保压切割装置</h3><div class="meta">CN115152986A · 2022-10-11 · 王晋、薛启龙、黄哲宁、李立鑫</div></div>
+      <div class="item"><span class="num">03</span><h3>一种井下随钻测量的泥浆脉冲信号的产生及识别方法</h3><div class="meta">CN115059458A · 2022-09-16 · 薛启龙、徐金满、曲建波、王晋、胡一航</div></div>
+      <div class="item"><span class="num">04</span><h3>一种机械式水力喷射导向垂直钻井系统</h3><div class="meta">CN114837557A · 2022-08-02 · 薛启龙、胡一航、王晋、曲建波</div></div>
+      <div class="item"><span class="num">05</span><h3>一种利用钻具振动参数判断岩石岩性的方法</h3><div class="meta">ZL202010448832.5 · 第一发明人（据申报材料）</div></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-h"><h2>在研项目</h2><span class="en">Projects</span></div>
+    <div class="two-col">
+      <div class="panel"><h3>长水平段岩屑床与阻卡风险监测</h3>
+        <p>国家科技重大专项专题（2025ZD1404602），主持，在研。负责底部钻柱振动反演模块，面向钻井工程实时数据到风险诊断的业务闭环。</p></div>
+      <div class="panel"><h3>万米科学钻探关键技术体系梳理</h3>
+        <p>在研。系统梳理深地专项与万米科学钻探的关键技术，覆盖钻探装备、随钻测量与智能化钻井技术谱系。</p></div>
+    </div>
+  </section>
+
+  <section id="code">
+    <div class="sec-h"><h2>开源代码</h2><span class="en">Code</span></div>
+    <div class="two-col">
+      <div class="panel"><h3><a href="https://github.com/tttx2107-boop/po-agent" target="_blank" rel="noopener">po-agent</a></h3>
+        <p>「破」通用型想法实现智能体。Python · 2026</p></div>
+      <div class="panel"><h3><a href="https://github.com/tttx2107-boop/report2ppt" target="_blank" rel="noopener">report2ppt</a></h3>
+        <p>结题报告按目标模板转换为结论导向的可编辑汇报 PPT。Python · 2026</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-h"><h2>联系方式</h2><span class="en">Contact</span></div>
+    <div class="two-col">
+      <div class="panel"><h3>邮件</h3><p><a href="mailto:wjyzm286@163.com">wjyzm286@163.com</a></p></div>
+      <div class="panel"><h3>链接</h3><p>
+        <a href="https://orcid.org/0000-0002-8544-5003" target="_blank" rel="noopener">ORCID</a> ·
+        <a href="https://github.com/tttx2107-boop" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="https://elib.cugb.edu.cn/https/77726476706e69737468656265737421e3f449932b317a1e7d1d8eaed6502720e2244f/scholar/scholarDetail/2910.shtml" target="_blank" rel="noopener">学校学者成果库</a>
+      </p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>数据说明：</b>姓名、职称、ORCID、邮箱与统计数字取自中国地质大学（北京）学者成果库公开页（2026-12-06 截图）；学院信息按本人当前口径（安全科学与工程学院），学者库页面仍显示「工程技术学院」，两处不一致，以本页为准。论文 DOI 经 Crossref 按标题比对核验；专利公开号与日期以学者成果库页面为准；项目与教育经历取自本人申报材料。</p>
+    <p><b>未列项：</b>获奖、教学、招生信息未核，暂不发布。统计数字为截图时点值，后续以来源页更新为准。</p>
+    <p style="margin-top:14px">© 2026 王晋 · 页面源码见 <a href="https://github.com/tttx2107-boop/tttx2107-boop.github.io" style="color:var(--accent)">GitHub</a></p>
+  </footer>
+
+</main>
+</body>
+</html>
